@@ -1,0 +1,19 @@
+a = int(input("Monnaie à rendre : "))
+B50 = a // 50
+b50 = a % 50
+print(f"Billets de 50 : {B50}")
+B20 = b50 // 20
+b20 = b50 % 20
+print(f"Billets de 20 : {B20}")
+B10 = b20 // 10
+b10 = b20 % 10
+print(f"Pièces de 10 : {B10}")
+B5 = b10 // 5
+b5 = b10 % 5
+print(f"Pièces de 5 : {B5}")
+B2 = b5 // 2
+b2 = b5 % 2
+print(f"Pièces de 2 : {B2}")
+B1 = b2 // 1
+b1 = b2 % 1
+print(f"Pièces de 1 : {B1}")
