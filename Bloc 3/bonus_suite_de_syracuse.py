@@ -10,5 +10,4 @@ while n != 1:
     if n > s :
         s = n
 
-print(e, "étapes")
-print("Maximum :", s)
+print(e, "étapes,", "maximum :", s)

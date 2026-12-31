@@ -1,0 +1,1 @@
+def calcul_total(prix, remise=0, frais=5):
